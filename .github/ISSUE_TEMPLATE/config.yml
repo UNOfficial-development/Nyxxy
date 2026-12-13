@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Support and project information
+    url: https://github.com/UNOfficial-development/Nyxxy/blob/main/SUPPORT.md
+    about: Read the project's support information.
+  - name: Security concerns
+    url: https://github.com/UNOfficial-development/Nyxxy/blob/main/SECURITY.md
+    about: Do not publish vulnerabilities, tokens, or sensitive information in a public issue. See the security policy for reporting guidance.
