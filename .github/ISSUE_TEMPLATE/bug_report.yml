@@ -1,0 +1,55 @@
+name: Bug report
+description: Report something that isn't working as expected in Nyxxy.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Nyxxy! Please avoid posting passwords, bot tokens, personal data, or private server information.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear description of the problem.
+      placeholder: Describe the issue...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the steps needed to trigger the issue.
+      placeholder: |
+        1. Run...
+        2. Use...
+        3. See...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Nyxxy version
+      description: If known, include the version or release.
+      placeholder: e.g. v1.0.0 / unknown
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment and additional context
+      description: Discord client/platform, relevant command or feature, and any other useful details. Remove sensitive information.
+    validations:
+      required: false
